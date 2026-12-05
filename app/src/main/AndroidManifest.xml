@@ -2,7 +2,7 @@
 
     <application
         android:label="Xəbərdarlıq"
-        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        android:theme="@android:style/Theme.Translucent.NoTitleBar">
 
         <activity
             android:name=".MainActivity"
