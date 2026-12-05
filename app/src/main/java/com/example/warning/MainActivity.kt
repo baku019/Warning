@@ -1,11 +1,11 @@
 package com.example.warning
 
+import android.app.Activity
 import android.media.AudioAttributes
 import android.media.MediaPlayer
 import android.os.Bundle
-import androidx.appcompat.app.AppCompatActivity
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : Activity() {
 
     private var player: MediaPlayer? = null
 
